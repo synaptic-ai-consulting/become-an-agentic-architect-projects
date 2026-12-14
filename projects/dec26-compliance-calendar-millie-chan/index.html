@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Regulatory Intelligence for Fund Compliance Calendars – Agentic Architect Capstone</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <style>
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "SF Pro Text", sans-serif;
+      margin: 0;
+      padding: 24px;
+      background: #020617;
+      color: #e5e7eb;
+      line-height: 1.6;
+    }
+    main {
+      max-width: 900px;
+      margin: 0 auto;
+    }
+    h1, h2 {
+      color: #f9fafb;
+    }
+    h1 {
+      font-size: 2rem;
+      line-height: 1.25;
+      margin-bottom: 0.5rem;
+    }
+    h2 {
+      margin-top: 1.8rem;
+      margin-bottom: 0.4rem;
+    }
+    p {
+      margin: 0.3rem 0;
+    }
+    a {
+      color: #93c5fd;
+    }
+    img {
+      max-width: 100%;
+      border-radius: 12px;
+      margin: 0.75rem 0;
+      border: 1px solid #1f2937;
+    }
+    ul { padding-left: 1.2rem; }
+    .table-wrap {
+      overflow-x: auto;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 0.5rem;
+    }
+    th, td {
+      border: 1px solid #1f2937;
+      padding: 6px 8px;
+      font-size: 0.9rem;
+      text-align: left;
+      vertical-align: top;
+    }
+    th {
+      background: #020617;
+    }
+    .meta {
+      color: #9ca3af;
+      font-size: 0.9rem;
+      margin-bottom: 0.8rem;
+    }
+    .pill {
+      display: inline-block;
+      border-radius: 999px;
+      padding: 3px 9px;
+      border: 1px solid #1f2937;
+      font-size: 0.8rem;
+      color: #9ca3af;
+      margin-right: 6px;
+    }
+    .screens {
+      list-style: none;
+      padding-left: 0;
+    }
+    .screens li {
+      margin-bottom: 1.5rem;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Regulatory Intelligence for Fund Compliance Calendars</h1>
+      <p class="meta">
+        Built by <strong>Millie Chan</strong> (<a href="https://github.com/milliec">@milliec</a>) –
+        Capstone for “Become an Agentic Architect / Mastering Multiagent AI Systems with CrewAI”,
+        Cohort 7: Nov 2 – Dec 11.
+      </p>
+      <p>
+        AI agents read regulatory text and draft filing rules linked to their source. A compliance
+        specialist checks and approves them, and ordinary code turns them into a fund's deadline
+        calendar.
+      </p>
+      <p>
+        <span class="pill">CrewAI</span><span class="pill">Human approval gates</span><span class="pill">FastAPI</span>
+      </p>
+      <p><a href="https://compliance-calendar-demo.onrender.com">Try the live demo</a> (fixed test
+        answers, no AI model; the first load may take about a minute).</p>
+      <img src="hero.png" alt="The published compliance calendar as the fund manager sees it: the next due date, 22 entries in 2027 and 4 marked as possibly not required" />
+    </header>
+
+    <section>
+      <h2>Problem &amp; Target Users</h2>
+      <p>
+        Investment funds receive their filing duties as legal text, spread across several layers of
+        rules. Teams turn that text into deadlines by hand, and documents describing the same duty can
+        disagree.
+      </p>
+      <p>
+        The <strong>compliance specialist</strong> reviews what the agents draft and approves each
+        stage. The <strong>General Partner</strong> (fund manager) reads the published calendar and
+        changes nothing. The project uses one fictional Luxembourg fund (FND-DEMO-01) and mock
+        regulatory text.
+      </p>
+    </section>
+
+    <section>
+      <h2>Solution Overview</h2>
+      <p>
+        The specialist moves from <em>writing</em> rules to <em>checking</em> them. Every drafted rule
+        arrives with the exact words it came from, a second agent looks for disagreements, and nothing
+        reaches the fund manager until a person has approved it three times over.
+      </p>
+      <p>
+        Where the AI cannot tell whether a rule applies, it says so and a person decides. Dates are
+        calculated by code, so the same inputs always give the same calendar.
+      </p>
+    </section>
+
+    <section>
+      <h2>Key Features</h2>
+      <ul>
+        <li><strong>Source-linked drafting</strong> – every rule carries a paragraph ID and a word-for-word quote.</li>
+        <li><strong>Independent checking</strong> – a separate agent flags sources that disagree. It never edits.</li>
+        <li><strong>Three human approval gates</strong> – rules, which rules apply, and publishing.</li>
+        <li><strong>Honest uncertainty</strong> – the judge can answer “unsure”, and a person must decide.</li>
+        <li><strong>Dates from code, not AI</strong> – weekend and holiday rolls are calculated the same way every time.</li>
+        <li><strong>Planted bad rule</strong> – a genuine quote that does not support its rule. The server refuses to approve it.</li>
+        <li><strong>Read-only calendar</strong> – what is due, when, who files and why, with the source quote.</li>
+        <li><strong>Audit log and answer key</strong> – outputs and decisions are logged, and runs are scored against known answers.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Multi-agent AI Crew</h2>
+      <p>
+        Three single-agent CrewAI crews, run in order by plain Python. Code, not an agent, decides what
+        happens next. The agents have no tools, no memory and no delegation, and cannot approve or
+        publish anything.
+      </p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Agent</th>
+              <th>Role</th>
+              <th>Tools / Integrations</th>
+              <th>Trigger</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Extractor</td>
+              <td>Turns a source document into obligation rows with exact quotes</td>
+              <td>None (language model only)</td>
+              <td>A review is started; once per main source document</td>
+            </tr>
+            <tr>
+              <td>Verifier</td>
+              <td>Checks one row against its quote and the other sources</td>
+              <td>None (language model only)</td>
+              <td>After drafting; once per row</td>
+            </tr>
+            <tr>
+              <td>Applicability judge</td>
+              <td>Answers applies, does not apply or unsure, citing fund facts</td>
+              <td>None (language model only)</td>
+              <td>After the first gate; once per approved rule</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p>
+        <strong>Flow:</strong> draft and check, then gate 1 (approve or reject each rule); judge what
+        applies, then gate 2 (confirm or overrule); calculate dates in code, then gate 3 (publish).
+      </p>
+    </section>
+
+    <section>
+      <h2>Technical Architecture</h2>
+      <ul>
+        <li><strong>Frontend</strong> – server-rendered pages (Jinja2 templates) with hand-written CSS.</li>
+        <li><strong>Backend</strong> – Python 3.12 and FastAPI in one process. Long steps run in the background.</li>
+        <li><strong>Data / storage</strong> – SQLite. Mock sources and the fund profile are YAML files.</li>
+        <li><strong>Integrations</strong> – CrewAI with OpenAI models, loaded only in real mode. No connections to regulators or email.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Deployment</h2>
+      <p>
+        Hosted on Render's free tier, deployed from the main branch after the automated checks
+        (GitHub Actions) pass. The hosted copy uses fixed test answers (“stand-in mode”): it has no
+        model key and CrewAI is not installed there, so visitors cannot trigger paid calls.
+      </p>
+      <p>
+        <strong>Where it stands:</strong> real models have been tested against an answer key. Most
+        criteria passed; three were not met consistently across three runs and are recorded as known
+        misses.
+      </p>
+    </section>
+
+    <section>
+      <h2>Screenshots</h2>
+      <p class="meta">Taken in stand-in mode, with mock data.</p>
+      <ul class="screens">
+        <li>
+          <img src="screen-1.png" alt="The review in progress: four steps across the top and each source document marked Done or Running" />
+          <p><strong>Agents at work.</strong> The specialist sees what is finished and what is still running.</p>
+        </li>
+        <li>
+          <img src="screen-2.png" alt="The planted rule with an Approval blocked label and a message saying the quote does not support the rule" />
+          <p><strong>A bad rule, stopped.</strong> The quote is real and passes the word-for-word check, but it does not support the rule, so approval is refused.</p>
+        </li>
+        <li>
+          <img src="screen-3.png" alt="An answer marked AI: can't tell, naming the missing fact, with the specialist choosing to add the rule" />
+          <p><strong>“Can't tell” is an answer.</strong> The AI names the missing fact and the person decides.</p>
+        </li>
+        <li>
+          <img src="screen-4.png" alt="The publish step, with a tick box confirming the rejected rule and unused paragraphs have been read" />
+          <p><strong>The last gate.</strong> Before publishing, the specialist confirms they have read what was left out.</p>
+        </li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>My Role &amp; Learnings as Agentic Architect</h2>
+      <p>I designed the product and its controls, and directed AI tools to build it.</p>
+      <ul>
+        <li><strong>Start with what must never go wrong.</strong> Make code and people responsible for that, and let AI speed up everything else.</li>
+        <li><strong>A real quote is not the same as support.</strong> A word-for-word check can pass on a rule the source never states, so a person still has to read it.</li>
+        <li><strong>The less an agent can do, the easier it is to trust.</strong> No tools and no power to approve keeps each agent's job small and checkable.</li>
+        <li><strong>Check framework defaults.</strong> CrewAI's default retry setting could turn one failing call into three requests, so it is set to zero.</li>
+        <li><strong>Measure, then report the misses.</strong> An answer key written in advance shows where the system is not yet good enough.</li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>

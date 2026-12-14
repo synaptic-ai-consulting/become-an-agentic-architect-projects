@@ -189,6 +189,33 @@
         "senior-safety",
         "CrewAI"
       ]
+    },
+    {
+      "projectTitle": "Regulatory Intelligence for Fund Compliance Calendars",
+      "authorName": "Millie Chan",
+      "authorGithub": "milliec",
+      "cohort": "Cohort 7",
+      "valueProposition": "AI agents draft source-linked filing rules from regulatory text; a specialist approves them at three gates, and ordinary code builds the fund's compliance calendar.",
+      "targetMarket": "Fund compliance specialists and the General Partners (fund managers) who rely on their filing calendars",
+      "heroImageUrl": "projects/dec26-compliance-calendar-millie-chan/hero.png",
+      "showcaseUrl": "projects/dec26-compliance-calendar-millie-chan/index.html",
+      "techStack": [
+        "CrewAI",
+        "FastAPI",
+        "SQLite",
+        "Jinja2",
+        "Python",
+        "Render",
+        "Claude Code",
+        "Cursor"
+      ],
+      "tags": [
+        "multi-agent",
+        "agentic-architect",
+        "capstone",
+        "human-in-the-loop",
+        "compliance"
+      ]
     }
   ]
 }
