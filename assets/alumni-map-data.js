@@ -474,6 +474,21 @@ window.ALUMNI_MAP_DATA = [
     "nameKey": "91cc8126e78d"
   },
   {
+    "company": "Cloudflare",
+    "title": "Senior Systems Engineer",
+    "place": "Berkeley, CA",
+    "lat": 37.8715,
+    "lng": -122.273,
+    "cohort": 7,
+    "nameKey": "69a6154cea98",
+    "projectTitle": "Regulatory Intelligence for Fund Compliance Calendars",
+    "showcaseUrl": "projects/dec26-compliance-calendar-millie-chan/index.html",
+    "heroImageUrl": "projects/dec26-compliance-calendar-millie-chan/hero.png",
+    "authorName": "Millie Chan",
+    "authorGithub": "milliec",
+    "projectCohort": "Cohort 7"
+  },
+  {
     "company": "Cognizant",
     "title": "Senior Associate",
     "place": "Uberlândia, MG",
