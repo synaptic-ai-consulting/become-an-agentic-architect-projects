@@ -1,11 +1,11 @@
 {
   "source": "https://maven.com/carmelo-iaria/agentic-architect#course-reviews",
-  "captured": "2026-09-24",
-  "count": 30,
-  "maven_rating": "5.0",
-  "maven_ratings": 34,
+  "captured": "2026-12-15",
+  "count": 37,
+  "maven_rating": "4.9",
+  "maven_ratings": 40,
   "stage": "R — Referrals (post-course alumni proof)",
-  "note": "Each PNG is a cropped Maven Alumni Reviews card from the expanded right-side panel, matching the published card layout (including Read more when the UI truncates).",
+  "note": "Synced from Maven course reviews API (api.maven.com/courses/16876/reviews). PNG filenames retained when a prior local crop existed; new entries keep a stable filename even if no PNG was captured.",
   "reviews": [
     {
       "index": 1,
@@ -65,7 +65,7 @@
       "date": "Apr 3, 2026",
       "badge": "LIVE COHORT",
       "truncated_in_ui": true,
-      "review_text": "Excellent Framework for Modern Software Development I found the Agentic Architect course's presented framework to be exceptionally well-suited for leveraging new dynamic concepts in software product development as a \"helpful assistant.\" Combined with experience from developing production-grade software products, it provides a professional structure that's qualified to be highly productive. GenAI agents take on key roles in software development, delivering solid baseline results while you retain full control—and still have fun with the coding. It's an ideal bridge from the classical world into these new dynamic times."
+      "review_text": "Excellent Framework for Modern Software Development\n\nI found the Agentic Architect course's presented framework to be exceptionally well-suited for leveraging new dynamic concepts in software product development as a \"helpful assistant.\" Combined with experience from developing production-grade software products, it provides a professional structure that's qualified to be highly productive. GenAI agents take on key roles in software development, delivering solid baseline results while you retain full control—and still have fun with the coding. It's an ideal bridge from the classical world into these new dynamic times."
     },
     {
       "index": 7,
@@ -75,7 +75,7 @@
       "date": "Apr 5, 2026",
       "badge": "LIVE COHORT",
       "truncated_in_ui": true,
-      "review_text": "Really enjoyed the Agentic Architect course, it genuinely opened up a whole new world for me as someone coming from a non-traditional coding background. It helped me think beyond interfaces and into systems, agents, and how work actually gets done with AI. I especially appreciated how practical and applicable the content was—I can already see how to bring this into my day-to-day work. Highly recommend for designers, PMs, or anyone curious about building with AI in a more structured way."
+      "review_text": "Really enjoyed the Agentic Architect course, it genuinely opened up a whole new world for me as someone coming from a non-traditional coding background.\n\nIt helped me think beyond interfaces and into systems, agents, and how work actually gets done with AI. I especially appreciated how practical and applicable the content was—I can already see how to bring this into my day-to-day work.\n\nHighly recommend for designers, PMs, or anyone curious about building with AI in a more structured way."
     },
     {
       "index": 8,
@@ -95,27 +95,27 @@
       "date": "Apr 19, 2026",
       "badge": "LIVE COHORT",
       "truncated_in_ui": true,
-      "review_text": "Highly recommend this course for anyone wanting to experience and understand what it's like to code using agents to support you in building what you envision. Carmelo's AAMAD framework is a step-by-step approach to translating a PRD into a working full-stack Crew AI agentic application. There's a lot of material covered, but you can always return for a deeper dive when you have more time. The framework itself is very structured: you build step by step using agents that take on the personas of a software delivery team. I'd definitely suggest completing the pre-course work — it prepares you well for the methodology and you learn how to use the agents and prompts within the AAMAD framework. I'd also recommend fully fleshing out your capstone PRD and MVP upfront so you don't spend too much time reworking things as you go. I haven't coded in a very long time, and I'm actually finding it very enjoyable now to build using AI. This course gave me a much better understanding of the shift in mindset required — and where to place your time and effort to get the most out of coding agents. If you have the time, you can even take your app all the way to production. Highly recommend. Thank you so much, Carmelo, for a really great learning experience!"
+      "review_text": "Highly recommend this course for anyone wanting to experience and understand what it's like to code using agents to support you in building what you envision. Carmelo's AAMAD framework is a step-by-step approach to translating a PRD into a working full-stack Crew AI agentic application. There's a lot of material covered, but you can always return for a deeper dive when you have more time. The framework itself is very structured: you build step by step using agents that take on the personas of a software delivery team.\n\nI'd definitely suggest completing the pre-course work — it prepares you well for the methodology and you learn how to use the agents and prompts within the AAMAD framework. I'd also recommend fully fleshing out your capstone PRD and MVP upfront so you don't spend too much time reworking things as you go.\n\nI haven't coded in a very long time, and I'm actually finding it very enjoyable now to build using AI. This course gave me a much better understanding of the shift in mindset required — and where to place your time and effort to get the most out of coding agents. If you have the time, you can even take your app all the way to production.\nHighly recommend. Thank you so much, Carmelo, for a really great learning experience!"
     },
     {
       "index": 10,
+      "file": "11-olya-2026-05-23.png",
+      "name": "Olya",
+      "title": "VP of Content Supply Chain Architecture · WorkFocus.io",
+      "date": "May 23, 2026",
+      "badge": "LIVE COHORT",
+      "truncated_in_ui": true,
+      "review_text": "The Agentic Architect class is a very structured, highly detailed, and inspirational experience. \n\nThe instructor is a real practitioner, always ready to assist and provide invaluable advice. \n\nThe group progressed nicely throughout the course, first enjoying the pre-course materials, which allowed participants to evaluate whether they wanted to move forward with the more robust build and hands-on exercises. The group experience and learning dynamic were amazing!\n\nI attended most of the lessons and participated in the majority of the discussions. I gained invaluable experience and extensive knowledge in this domain, developed a deeper understanding of agentic architecture challenges, explored ready-to-apply strategies, and earned practical skills.\n\nThank you so much for this unforgettable experience!"
+    },
+    {
+      "index": 11,
       "file": "10-beatriz-2026-05-23.png",
       "name": "Beatriz",
       "title": "Project Leader · Cognizant",
       "date": "May 23, 2026",
       "badge": "LIVE COHORT",
       "truncated_in_ui": false,
-      "review_text": "This course was a complete mind-shifter for me. Understanding the core mechanics of how to build and connect agents has been empowering. I’m leaving with a portfolio of new ideas and the exact tools I need to build them out myself!"
-    },
-    {
-      "index": 11,
-      "file": "11-olya-2026-05-23.png",
-      "name": "Olya",
-      "title": "Adobe Workfront Architect · WorkFocus.io",
-      "date": "May 23, 2026",
-      "badge": "LIVE COHORT",
-      "truncated_in_ui": true,
-      "review_text": "The Agentic Architect class is a very structured, highly detailed, and inspirational experience. The instructor is a real practitioner, always ready to assist and provide invaluable advice. The group progressed nicely throughout the course, first enjoying the pre-course materials, which allowed participants to evaluate whether they wanted to move forward with the more robust build and hands-on exercises. The group experience and learning dynamic were amazing! I attended most of the lessons and participated in the majority of the discussions. I gained invaluable experience and extensive knowledge in this domain, developed a deeper understanding of agentic architecture challenges, explored ready-to-apply strategies, and earned practical skills. Thank you so much for this unforgettable experience!"
+      "review_text": "This course was a complete mind-shifter for me.\nUnderstanding the core mechanics of how to build and connect agents has been empowering. I’m leaving with a portfolio of new ideas and the exact tools I need to build them out myself!"
     },
     {
       "index": 12,
@@ -155,7 +155,7 @@
       "date": "June 5, 2026",
       "badge": "LIVE COHORT",
       "truncated_in_ui": false,
-      "review_text": "Great course to understand how AAMAD + CrewAI work together. Carmelo is a nice guy that tried to help us in each step of the course. I missed some deployment material and troubleshooting, but it was a great course overall."
+      "review_text": "Great course to understand how AAMAD + CrewAI work together.\nCarmelo is a nice guy that tried to help us in each step of the course.\nI missed some deployment material and troubleshooting, but it was a great course overall."
     },
     {
       "index": 16,
@@ -189,16 +189,6 @@
     },
     {
       "index": 19,
-      "file": "19-alberto-2026-07-10.png",
-      "name": "Alberto",
-      "title": "Cyberspace Technical Director · NATO",
-      "date": "July 10, 2026",
-      "badge": "LIVE COHORT",
-      "truncated_in_ui": true,
-      "review_text": "I have to say that this has been a wonderful journey. Many years ago, I developed safety-critical software using the waterfall approach and every possible engineering safeguard. On average, we produced around 8–10 lines of production code per day—including requirements, design, implementation, integration, testing, and documentation. A year ago, I started experimenting with vibe coding. It felt like stepping into a completely different world—a genuine paradigm shift that challenged everything I had learned about software engineering. Then AAMAD came to the rescue. AAMAD allows me to take full advantage of today's AI-assisted development tools while providing the process, structure, and engineering discipline needed to stay in control. It gives you visibility over the development process, the architecture, and the final product. Once you understand the underlying software engineering principles, AI stops feeling like a black box and becomes a powerful engineering tool. The definition of the AAMAD agents is particularly well thought out, enabling extremely rapid development without sacrificing structure or quality. The structure and pace of the course are equally impressive. Each phase builds naturally on the previous one, and you are encouraged to pause at key milestones to validate your work before moving forward. Along the way, you gain practical experience with concepts that have become essential for modern software engineering, including CI/CD, cloud deployment, observability, performance optimization, and token and cost management. This is not a course made of slides, nor one designed simply to tick a training box. It is a course to learn by building, to practice on a meaningful real-world project, and to grow as a software engineer. Looking back, the time, effort, and resources invested have been more than worthwhile. My sincere thanks and congratulations go to Carmelo Iaria for continuously keeping the learning materials current and relevant, for his daily engagement with the students, and for the encouragement, flexibility, and support he provided during the many occasions when I was unable to attend the live sessions. I also greatly appreciate the remarkable amount of additional material he shares with us beyond what was already a comprehensive course."
-    },
-    {
-      "index": 20,
       "file": "20-mohit-2026-07-10.png",
       "name": "Mohit",
       "title": "Sr Product Manager · Experian",
@@ -208,10 +198,20 @@
       "review_text": "Good Course Overall!"
     },
     {
+      "index": 20,
+      "file": "19-alberto-2026-07-10.png",
+      "name": "Alberto",
+      "title": "Cyberspace Technical Director · NATO",
+      "date": "July 10, 2026",
+      "badge": "LIVE COHORT",
+      "truncated_in_ui": true,
+      "review_text": "I have to say that this has been a wonderful journey.\n\nMany years ago, I developed safety-critical software using the waterfall approach and every possible engineering safeguard. On average, we produced around 8–10 lines of production code per day—including requirements, design, implementation, integration, testing, and documentation.\n\nA year ago, I started experimenting with vibe coding. It felt like stepping into a completely different world—a genuine paradigm shift that challenged everything I had learned about software engineering.\n\nThen AAMAD came to the rescue.\n\nAAMAD allows me to take full advantage of today's AI-assisted development tools while providing the process, structure, and engineering discipline needed to stay in control. It gives you visibility over the development process, the architecture, and the final product. Once you understand the underlying software engineering principles, AI stops feeling like a black box and becomes a powerful engineering tool. The definition of the AAMAD agents is particularly well thought out, enabling extremely rapid development without sacrificing structure or quality.\n\nThe structure and pace of the course are equally impressive. Each phase builds naturally on the previous one, and you are encouraged to pause at key milestones to validate your work before moving forward. Along the way, you gain practical experience with concepts that have become essential for modern software engineering, including CI/CD, cloud deployment, observability, performance optimization, and token and cost management.\n\nThis is not a course made of slides, nor one designed simply to tick a training box. It is a course to learn by building, to practice on a meaningful real-world project, and to grow as a software engineer.\n\nLooking back, the time, effort, and resources invested have been more than worthwhile.\n\nMy sincere thanks and congratulations go to Carmelo Iaria for continuously keeping the learning materials current and relevant, for his daily engagement with the students, and for the encouragement, flexibility, and support he provided during the many occasions when I was unable to attend the live sessions. I also greatly appreciate the remarkable amount of additional material he shares with us beyond what was already a comprehensive course."
+    },
+    {
       "index": 21,
       "file": "21-jorge-2026-07-13.png",
       "name": "Jorge",
-      "title": "AI Software Engineer · Marisa Peer",
+      "title": "Tech Lead · Capital One",
       "date": "July 13, 2026",
       "badge": "LIVE COHORT",
       "truncated_in_ui": false,
@@ -241,14 +241,24 @@
       "index": 24,
       "file": "24-aprill-2026-09-11.png",
       "name": "Aprill",
-      "title": "Sr. UX Researcher · Cisco Systems, Inc.",
+      "title": "Sr. UX Researcher · Cisco Systems, Inc. ",
       "date": "Sep 11, 2026",
       "badge": "LIVE COHORT",
       "truncated_in_ui": true,
-      "review_text": "Here's the same review with every `—` replaced: --- Carmelo Iaria's feedback on my capstone (an onboarding-plan tool built with CrewAI) was some of the most precise, actionable guidance I've gotten in a technical course. Early on, he caught that my architecture was solid but my task catalog was empty, and instead of just flagging it, he explained exactly why that mattered (\"don't let the AI invent your company's real onboarding tasks\") and gave me a clear, scoped next step: one role, one real catalog, one working demo before anything else.* *Throughout the build, his check-ins came at exactly the right moments, pushing for a UI when the CLI-only scope needed to grow, and trusting the architecture we'd already locked in rather than second-guessing it later. He has a rare combination of deep technical knowledge (CrewAI, agent architectures, production patterns) and genuine patience for students working through unfamiliar tools for the first time. I came out of this course with a fully working, tested, multi-agent application, and a much clearer sense of how to reason about AI system design, not just how to prompt an AI to build something. I HIGHLY recommend this course for others especially for people like me without a technical background [I am a UX Researcher not an engineer]."
+      "review_text": "Here's the same review with every `—` replaced:\n\n---\n\nCarmelo Iaria's feedback on my capstone (an onboarding-plan tool built with CrewAI) was some of the most precise, actionable guidance I've gotten in a technical course. Early on, he caught that my architecture was solid but my task catalog was empty, and instead of just flagging it, he explained exactly why that mattered (\"don't let the AI invent your company's real onboarding tasks\") and gave me a clear, scoped next step: one role, one real catalog, one working demo before anything else.*\n\n*Throughout the build, his check-ins came at exactly the right moments, pushing for a UI when the CLI-only scope needed to grow, and trusting the architecture we'd already locked in rather than second-guessing it later. He has a rare combination of deep technical knowledge (CrewAI, agent architectures, production patterns) and genuine patience for students working through unfamiliar tools for the first time. I came out of this course with a fully working, tested, multi-agent application, and a much clearer sense of how to reason about AI system design, not just how to prompt an AI to build something. I HIGHLY recommend this course for others especially for people like me without a technical background [I am a UX Researcher not an engineer]."
     },
     {
       "index": 25,
+      "file": "26-sunil-2026-09-12.png",
+      "name": "Sunil",
+      "title": "CTO  · Mphasis",
+      "date": "Sep 12, 2026",
+      "badge": "LIVE COHORT",
+      "truncated_in_ui": false,
+      "review_text": "Deep, genuinely hands-on course on agentic architecture. It goes well beyond theory into real multi-agent design, orchestration, and production concerns like observability and CI/CD. I applied it directly to a multi-agent project of my own and it held up. Highly recommended."
+    },
+    {
+      "index": 26,
       "file": "25-nick-2026-09-12.png",
       "name": "Nick",
       "title": "Client Platform Engineer · docusign",
@@ -258,20 +268,10 @@
       "review_text": "The hardest part of delivering an agentic workflow is ensuring your vision aligns with the code. Carmelo's class taught me how to break down and develop my ideas sequentially using his clear methodology. The knowledge I gained will definitely shape my future projects."
     },
     {
-      "index": 26,
-      "file": "26-sunil-2026-09-12.png",
-      "name": "Sunil",
-      "title": "CTO · Mphasis",
-      "date": "Sep 12, 2026",
-      "badge": "LIVE COHORT",
-      "truncated_in_ui": false,
-      "review_text": "Deep, genuinely hands-on course on agentic architecture. It goes well beyond theory into real multi-agent design, orchestration, and production concerns like observability and CI/CD. I applied it directly to a multi-agent project of my own and it held up. Highly recommended."
-    },
-    {
       "index": 27,
       "file": "27-raj-2026-09-13.png",
       "name": "Raj",
-      "title": "VP of Analytics · Fintech",
+      "title": "SVP of Data, Analytics & AI · Legal Fintech",
       "date": "Sep 13, 2026",
       "badge": "LIVE COHORT",
       "truncated_in_ui": true,
@@ -284,8 +284,8 @@
       "title": "Data Scientist · MiBanco",
       "date": "Sep 14, 2026",
       "badge": "LIVE COHORT",
-      "truncated_in_ui": false,
-      "review_text": "The whole course experience has been excellent. I learned a lot, especially about CrewAI and agentic architecture. Learning to approach problems in different ways, while balancing complexity and precision, was a real mindset shift for me. I also really valued the integration and testing process to ensure consistent results. Due to some time constraints, I had to postpone the final part, but I'll be coming back to complete it with a lot of enthusiasm. I'm very grateful for the experience and look forward to completing the course."
+      "truncated_in_ui": true,
+      "review_text": "The whole course experience has been excellent. I learned a lot, especially about CrewAI and agentic architecture. Learning to approach problems in different ways, while balancing complexity and precision, was a real mindset shift for me.\n\nI also really valued the integration and testing process to ensure consistent results. Due to some time constraints, I had to postpone the final part, but I’ll be coming back to complete it with a lot of enthusiasm. I’m very grateful for the experience and look forward to completing the course."
     },
     {
       "index": 29,
@@ -294,8 +294,8 @@
       "title": "Delivery Director · Salesforce",
       "date": "Sep 17, 2026",
       "badge": "LIVE COHORT",
-      "truncated_in_ui": false,
-      "review_text": "\"Become an Agentic Architect\" was one of the most insightful courses I've taken on AI-assisted development. The AAMAD framework (Define, Build, Deliver) gave me a structured, repeatable way to work with agents instead of improvising with prompts. The biggest takeaway for me was truly understanding multi-agent orchestration: not just how to build it, but how to design where humans stay in the loop so the system remains reliable and accountable. The collaboration with my Cohort (my peers), was incredibly valuable. Seeing how others approached problems, opportunities, and their lessons learned, deepened my learning. I came away having actually built something, not just learned concepts. Highly recommend it to anyone who wants to move from experimenting with AI to architecting real agentic systems."
+      "truncated_in_ui": true,
+      "review_text": "\"Become an Agentic Architect\" was one of the most insightful courses I've taken on AI-assisted development. The AAMAD framework (Define, Build, Deliver) gave me a structured, repeatable way to work with agents instead of improvising with prompts. The biggest takeaway for me was truly understanding multi-agent orchestration: not just how to build it, but how to design where humans stay in the loop so the system remains reliable and accountable. The collaboration with my Cohort (my peers), was incredibly valuable. Seeing how others approached problems, opportunities,  and their lessons learned, deepened my learning. I came away having actually built something, not just learned concepts. Highly recommend it to anyone who wants to move from experimenting with AI to architecting real agentic systems."
     },
     {
       "index": 30,
@@ -305,8 +305,78 @@
       "date": "Sep 23, 2026",
       "badge": "LIVE COHORT",
       "truncated_in_ui": true,
-      "review_text": "This was one of the most comprehensive AI classes I've taken. From day 1, the foundation was the key to understanding so much of what followed. Carmelo did a great job of delivering the material in a way that worked for every level. Beyond the hands-on portion, there were plenty of additional resources that helped me understand why I was doing what I was doing. The AAMAD framework was and is flexible enough to customize to whatever I could imagine. The one-on-ones were key for me. When I couldn't get out of my own head to push through, that extra time was exactly what I needed to overcome the challenge."
+      "review_text": "This was one of the most comprehensive AI classes I've taken. From day 1, the foundation was the key to understanding so much of what followed. Carmelo did a great job of delivering the material in a way that worked for every level. Beyond the hands-on portion, there were plenty of additional resources that helped me understand why I was doing what I was doing. The AAMAD framework was and is flexible enough to customize to whatever I could imagine. \n\nThe one-on-ones were key for me. When I couldn't get out of my own head to push through, that extra time was exactly what I needed to overcome the challenge."
+    },
+    {
+      "index": 31,
+      "file": "31-rudolfo-2026-10-21.png",
+      "name": "Rudolfo",
+      "title": "Architect · Solutis",
+      "date": "Oct 21, 2026",
+      "badge": "LIVE COHORT",
+      "truncated_in_ui": false,
+      "review_text": "Ótimo curso! Realmente entrega o que promete."
+    },
+    {
+      "index": 32,
+      "file": "32-bhendon-2026-10-30.png",
+      "name": "Bhendon",
+      "title": "Jr. Software Developer · Cognizant",
+      "date": "Oct 30, 2026",
+      "badge": "LIVE COHORT",
+      "truncated_in_ui": true,
+      "review_text": "Great course and a very hands-on learning experience. I learned how to go beyond building individual AI agents and start thinking about the architecture of complete multi-agent systems.\nUsing the AAMAD Framework, I built a multi-agent IT Help Desk support system with CrewAI as my capstone project, which was a great way to apply the concepts in practice.\nThanks to Carmelo Iaria for the guidance and for sharing such a practical and structured approach to agentic architecture. Definitely a valuable experience!"
+    },
+    {
+      "index": 33,
+      "file": "33-irvin-2026-10-30.png",
+      "name": "Irvin",
+      "title": "Project Coordinator · Cognizant",
+      "date": "Oct 30, 2026",
+      "badge": "LIVE COHORT",
+      "truncated_in_ui": false,
+      "review_text": "Very nice training where I was able to build a scalable app using the best software engineering principles. The more important thing was that we did the training step-by-step, from the use case to the deployment."
+    },
+    {
+      "index": 34,
+      "file": "34-fabiola-2026-10-31.png",
+      "name": "Fabiola",
+      "title": "Project Leader · COGNIZANT",
+      "date": "Oct 31, 2026",
+      "badge": "LIVE COHORT",
+      "truncated_in_ui": true,
+      "review_text": "This course provided a valuable hands-on experience, connecting AI, technology, business processes, and governance. It challenged me to understand a project end-to-end and apply AI agents to a real business workflow. A great opportunity to develop new skills, strengthen business-oriented thinking, and turn ideas into practical solutions. Highly recommended!"
+    },
+    {
+      "index": 35,
+      "file": "35-renan-2026-11-07.png",
+      "name": "Renan",
+      "title": "Sr Power Platform Developer · Cognizant",
+      "date": "Nov 7, 2026",
+      "badge": "LIVE COHORT",
+      "truncated_in_ui": true,
+      "review_text": "Overall, I had a very positive experience with the course. I was able to learn a lot and develop a good understanding of the concepts, frameworks, and practices introduced throughout the program. The hands-on approach and the Capstone project were particularly valuable in helping me apply the knowledge acquired.\n\nAs an opportunity for improvement, I believe some topics could benefit from a more detailed introduction to fundamental concepts. Since the audience included participants with different levels of technical experience, providing additional explanations of basic concepts could make the content more accessible, particularly for those with less programming experience.\n\nOverall, it was a valuable learning experience, and I would recommend the course."
+    },
+    {
+      "index": 36,
+      "file": "36-nonato-2026-11-09.png",
+      "name": "Nonato",
+      "title": "Project Manager · Cognizant",
+      "date": "Nov 9, 2026",
+      "badge": "LIVE COHORT",
+      "truncated_in_ui": true,
+      "review_text": "I really enjoyed the course and especially the way it is structured. It makes the process of building agentic solutions clear, practical, and easy to understand.\n\nWhat I found particularly valuable was the concept of assigning each agent a specific role. I like to think of a multi-agent system as a real team: everyone has a specific responsibility and area of expertise, but they need to work together to achieve the final objective.\n\nThis perspective really changed the way I think about AI agents. Instead of trying to create one agent that does everything, we can design a system where responsibilities are distributed across specialized agents.\n\nCombined with well-designed prompts and clear context, this approach can produce incredible results.\n\nFor me, one of the biggest lessons from the course was that the real value is not just in building agents, but in architecting the system behind them, defining roles, interactions, responsibilities, and the right conditions for the entire solution to work effectively."
+    },
+    {
+      "index": 37,
+      "file": "37-millie-2026-12-14.png",
+      "name": "Millie",
+      "title": "Product Designer · Self-employed",
+      "date": "Dec 14, 2026",
+      "badge": "LIVE COHORT",
+      "truncated_in_ui": false,
+      "review_text": "Really enjoy the course, the best is learning by doing. There are tones of useful materials you can refer to over the course."
     }
   ],
-  "ordering": "Chronological by review date received (oldest = 01, newest = 30)."
+  "ordering": "Chronological by review date received (oldest = 01, newest = 37)."
 }
